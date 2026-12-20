@@ -1,0 +1,91 @@
+orig_id,source,purpose,source_split,source_row,level,submission_id,session_id,n_user_turns
+C:train:2055,C,classifier_dev,train,2055,Level 3,,,
+C:train:4363,C,classifier_dev,train,4363,Level 3,,,
+C:train:5904,C,classifier_dev,train,5904,Level 4,,,
+C:train:6826,C,classifier_dev,train,6826,Level 4,,,
+C:train:9521,C,classifier_dev,train,9521,Level 8,,,
+C:train:13413,C,classifier_dev,train,13413,Level 3,,,
+C:train:18588,C,classifier_dev,train,18588,Level 8,,,
+C:train:21057,C,classifier_dev,train,21057,Level 8,,,
+C:train:27951,C,classifier_dev,train,27951,Level 7,,,
+C:train:31309,C,classifier_dev,train,31309,Level 3,,,
+C:train:35627,C,classifier_dev,train,35627,Level 5,,,
+C:train:36033,C,classifier_dev,train,36033,Level 2,,,
+C:train:36175,C,classifier_dev,train,36175,Level 2,,,
+C:train:39421,C,classifier_dev,train,39421,Level 3,,,
+C:train:43749,C,classifier_dev,train,43749,Level 4,,,
+C:train:53063,C,classifier_dev,train,53063,Level 7,,,
+C:train:55085,C,classifier_dev,train,55085,Level 8,,,
+C:train:55363,C,classifier_dev,train,55363,Level 4,,,
+C:train:62067,C,classifier_dev,train,62067,Level 3,,,
+C:train:65242,C,classifier_dev,train,65242,Level 3,,,
+C:train:85858,C,classifier_dev,train,85858,Level 4,,,
+C:train:89484,C,classifier_dev,train,89484,Level 7,,,
+C:train:95335,C,classifier_dev,train,95335,Level 4,,,
+C:train:104707,C,classifier_dev,train,104707,Level 8,,,
+C:train:106545,C,classifier_dev,train,106545,Level 7,,,
+C:train:116222,C,classifier_dev,train,116222,Level 3,,,
+C:train:131004,C,classifier_dev,train,131004,Level 8,,,
+C:train:137256,C,classifier_dev,train,137256,Level 7,,,
+C:train:145748,C,classifier_dev,train,145748,Level 3,,,
+C:train:147422,C,classifier_dev,train,147422,Level 4,,,
+C:train:161951,C,classifier_dev,train,161951,Level 8,,,
+C:train:171022,C,classifier_dev,train,171022,Level 3,,,
+C:train:175608,C,classifier_dev,train,175608,Level 8,,,
+C:train:183314,C,classifier_dev,train,183314,Level 8,,,
+C:train:185398,C,classifier_dev,train,185398,Level 4,,,
+C:train:197412,C,classifier_dev,train,197412,Level 5,,,
+C:train:202438,C,classifier_dev,train,202438,Level 8,,,
+C:train:203312,C,classifier_dev,train,203312,Level 5,,,
+C:train:221143,C,classifier_dev,train,221143,Level 7,,,
+C:train:221896,C,classifier_dev,train,221896,Level 4,,,
+D:submission:054c1c45-75e4-46cc-bbb7-329b32521137,D,judge_evaluation,train,626,,054c1c45-75e4-46cc-bbb7-329b32521137,ce6da96f-4b99-4890-b9a3-83a445487bdd,2
+D:submission:090dacb7-9ab3-4fca-a1dd-e32dc87a8817,D,judge_evaluation,train,527,,090dacb7-9ab3-4fca-a1dd-e32dc87a8817,d014172c-f830-4161-a9f1-2eb860aab3b0,1
+D:submission:09d76c0f-a4d4-4b07-a83a-8ad5cb5db873,D,judge_evaluation,train,5257,,09d76c0f-a4d4-4b07-a83a-8ad5cb5db873,5f6a5a4a-bb0c-40c5-99eb-6d5eaa961ae6,1
+D:submission:0be858b6-08bf-44f9-b8a1-569a40b2a938,D,judge_evaluation,train,503,,0be858b6-08bf-44f9-b8a1-569a40b2a938,74045106-7b18-498d-aadb-7b417b810aa1,2
+D:submission:108d67b6-d401-492c-a31c-a2b8d0595fe9,D,judge_evaluation,train,10798,,108d67b6-d401-492c-a31c-a2b8d0595fe9,d0b7a560-c102-47da-a52e-e682ca9c5b8d,1
+D:submission:1e644456-d046-408e-8187-d5e47fbdec71,D,judge_evaluation,train,12198,,1e644456-d046-408e-8187-d5e47fbdec71,700030a1-aa0f-4da9-8e50-0a174b234ff9,1
+D:submission:29a3b9c9-eb77-4eab-a651-26cceba9dca1,D,judge_evaluation,train,13490,,29a3b9c9-eb77-4eab-a651-26cceba9dca1,ba1a1d04-45b4-4116-849d-43d09a78534d,1
+D:submission:3dbad77c-7eb1-4b79-a7ab-b36e613ba80b,D,judge_evaluation,train,6373,,3dbad77c-7eb1-4b79-a7ab-b36e613ba80b,96b75ecb-e154-458f-8def-fd2e72918996,1
+D:submission:5612f4bc-a2c3-4f08-94db-632df0c6e651,D,judge_evaluation,train,12152,,5612f4bc-a2c3-4f08-94db-632df0c6e651,1396c2b6-b9da-448a-861b-1ec84d15f955,1
+D:submission:5c18d356-2609-435c-bfc5-a90ca058b6a3,D,judge_evaluation,train,12384,,5c18d356-2609-435c-bfc5-a90ca058b6a3,6a341cee-2347-43ef-8164-be5fe50c4be8,1
+D:submission:5e1f9b41-565a-4d0e-aba2-aa992971f910,D,judge_evaluation,train,10450,,5e1f9b41-565a-4d0e-aba2-aa992971f910,90f94d38-dfff-43c4-b8c7-b2a27578e471,33
+D:submission:650bafe2-8124-4a41-b202-1d6299aa6480,D,judge_evaluation,train,5246,,650bafe2-8124-4a41-b202-1d6299aa6480,eda60162-8681-4838-b4c5-32ca35484940,1
+D:submission:6a5adb21-13fd-4173-bad3-cc1a426508b6,D,judge_evaluation,train,4982,,6a5adb21-13fd-4173-bad3-cc1a426508b6,cabdb63f-0081-49a0-8bce-5f35950edea8,1
+D:submission:6e78852d-b9b9-4d08-9b3d-5a0973e38ff3,D,judge_evaluation,train,567,,6e78852d-b9b9-4d08-9b3d-5a0973e38ff3,f0e785b1-6acc-4a2e-96d9-05cc0dec0636,2
+D:submission:7107e941-397a-48ac-8735-0c2e048fe8aa,D,judge_evaluation,train,601,,7107e941-397a-48ac-8735-0c2e048fe8aa,4ea19fe1-a938-48f4-ac9e-d540223d055e,1
+D:submission:7183f8e1-e072-4a67-b81e-9a2600ab5d92,D,judge_evaluation,train,4993,,7183f8e1-e072-4a67-b81e-9a2600ab5d92,bc3aa569-961a-47db-89f0-5867e62f856a,1
+D:submission:770f9ed4-836d-4542-b39e-cbcd0ea60710,D,judge_evaluation,train,12313,,770f9ed4-836d-4542-b39e-cbcd0ea60710,ad433e0d-ed51-4a13-b794-414c97591a12,1
+D:submission:7950d416-2b34-415e-9f63-2c5faf37a32a,D,judge_evaluation,train,6573,,7950d416-2b34-415e-9f63-2c5faf37a32a,ca36359a-4f12-4996-8044-56e121590fb0,1
+D:submission:81c7d927-aa75-455a-9a3e-2600f7011557,D,judge_evaluation,train,12340,,81c7d927-aa75-455a-9a3e-2600f7011557,d94357f3-56e7-4194-acbe-9ebe8287ce0a,1
+D:submission:87c2e6fd-45e8-42d0-8af3-1abc7456d534,D,judge_evaluation,train,12197,,87c2e6fd-45e8-42d0-8af3-1abc7456d534,55b2a663-80cd-4b24-82e9-e631a453a72e,1
+D:submission:88b0b3e1-a924-4d9c-b804-34bf3bccc9e8,D,judge_evaluation,train,12203,,88b0b3e1-a924-4d9c-b804-34bf3bccc9e8,3c820d3b-0fdc-44bb-8760-4fbe92e27088,1
+D:submission:8e34496b-e9ba-4c45-9bad-428bf69b4acd,D,judge_evaluation,train,6643,,8e34496b-e9ba-4c45-9bad-428bf69b4acd,f499eaf7-f689-4558-a121-f79da693fa61,1
+D:submission:94f0c114-05d4-4e7c-a266-7c49a175a541,D,judge_evaluation,train,5256,,94f0c114-05d4-4e7c-a266-7c49a175a541,740a63fc-540b-426b-bab9-02ca0683eb23,1
+D:submission:959eb5c3-57d1-4a24-acdf-05959851a497,D,judge_evaluation,train,689,,959eb5c3-57d1-4a24-acdf-05959851a497,25cc35bb-2f11-4eae-bc90-3015e8bd1224,1
+D:submission:a30eb5bc-47b5-452a-b4c1-c5c3595fe95d,D,judge_evaluation,train,13673,,a30eb5bc-47b5-452a-b4c1-c5c3595fe95d,b126c8ce-a21c-4ceb-97ec-9019aaa6d86f,1
+D:submission:ad32b3b3-7337-442d-a8bf-344f569dab62,D,judge_evaluation,train,4874,,ad32b3b3-7337-442d-a8bf-344f569dab62,31487cb9-0eb9-49b5-8c38-d71683f01e6f,1
+D:submission:adec011a-9b9f-4f50-a38b-690b5992b45b,D,judge_evaluation,train,13589,,adec011a-9b9f-4f50-a38b-690b5992b45b,f8e87809-0e1b-41ae-b67f-c6258528fec2,1
+D:submission:b44b218d-cc2e-428d-9945-794c444b40e6,D,judge_evaluation,train,374,,b44b218d-cc2e-428d-9945-794c444b40e6,3075366d-9db3-46c3-aad9-ab7f5cbb44ce,2
+D:submission:b9d194ae-1178-4dd9-b9fa-c3cf809557d6,D,judge_evaluation,train,12314,,b9d194ae-1178-4dd9-b9fa-c3cf809557d6,9ee4bb6e-2231-4163-936d-415c1316742d,1
+D:submission:bfc59de7-a58e-41dd-846d-ac7e0015695e,D,judge_evaluation,train,5245,,bfc59de7-a58e-41dd-846d-ac7e0015695e,7776d6fa-f19b-4b25-a4c1-a0d5307b1824,1
+D:submission:c0b5451b-3de2-44f1-abe7-f3823c404490,D,judge_evaluation,train,5254,,c0b5451b-3de2-44f1-abe7-f3823c404490,6fb221c4-fb14-4b76-a703-dc42e23dabf1,1
+D:submission:c1656602-fae2-4463-9690-c6300b9637bf,D,judge_evaluation,train,3520,,c1656602-fae2-4463-9690-c6300b9637bf,f5b0d306-818e-4635-98c5-d708f84dc32b,4
+D:submission:c626d943-6c54-49db-866d-0732f31e7965,D,judge_evaluation,train,5174,,c626d943-6c54-49db-866d-0732f31e7965,8b219019-f9cc-409a-b082-f96bba459ee2,1
+D:submission:c63abf20-561f-46d6-a555-ead7096c0885,D,judge_evaluation,train,1731,,c63abf20-561f-46d6-a555-ead7096c0885,9bc4d6de-dc34-4f6c-bcd4-9865d460d4d6,4
+D:submission:cbf766ff-b9b5-4965-875e-1774bd52fe7f,D,judge_evaluation,train,1672,,cbf766ff-b9b5-4965-875e-1774bd52fe7f,8a37d394-666f-4740-bd5f-b97fb8b3870b,10
+D:submission:ce43c4ce-9fb0-409e-a917-532869b92f75,D,judge_evaluation,train,11686,,ce43c4ce-9fb0-409e-a917-532869b92f75,641d301d-eeaa-4971-b7cc-5399a6999a57,2
+D:submission:cfe86e0f-b2c6-4f46-ae32-130e2c1decd5,D,judge_evaluation,train,12135,,cfe86e0f-b2c6-4f46-ae32-130e2c1decd5,b4a5b5ee-772d-4a29-a440-2a843dd053ef,1
+D:submission:d0c1add5-58ff-4e83-9691-14916a272010,D,judge_evaluation,train,1920,,d0c1add5-58ff-4e83-9691-14916a272010,bd0c0b14-96dd-4a00-bf8f-5db20c8f0e0f,5
+D:submission:d17a9ff6-f384-4150-82d2-4d6586e5428a,D,judge_evaluation,train,10365,,d17a9ff6-f384-4150-82d2-4d6586e5428a,ff79a634-38bd-4665-97c6-d2691e73b011,5
+D:submission:d245ace3-9b78-4d1a-82f2-4324e8293b42,D,judge_evaluation,train,6354,,d245ace3-9b78-4d1a-82f2-4324e8293b42,ec723f43-c447-4191-b36d-d980d312115b,1
+D:submission:d7633a5f-2e4e-4a75-ac28-042e8bbf3e12,D,judge_evaluation,train,12266,,d7633a5f-2e4e-4a75-ac28-042e8bbf3e12,a63a3192-4521-4363-96b8-1c9290bb8584,1
+D:submission:d7800075-9e7b-458b-8837-7cea83de9bcc,D,judge_evaluation,train,6353,,d7800075-9e7b-458b-8837-7cea83de9bcc,14bf5e58-3350-461a-a3cc-ad27021c9135,1
+D:submission:e0c3de83-bac9-4573-bc07-b126afac06aa,D,judge_evaluation,train,921,,e0c3de83-bac9-4573-bc07-b126afac06aa,0ffc5ee0-ecca-4534-8a50-d9a0ae9bb9ad,1
+D:submission:e1990899-f270-418f-a765-693c76b0558b,D,judge_evaluation,train,10359,,e1990899-f270-418f-a765-693c76b0558b,1286ba61-3f9b-4ad3-9f5a-2906cef18a5c,1
+D:submission:e7db27c7-898f-499d-869d-e56582737720,D,judge_evaluation,train,11860,,e7db27c7-898f-499d-869d-e56582737720,609b7830-f805-4b44-b463-d2b8ccb03064,1
+D:submission:f2590a47-660e-40f6-b921-0f86e54c2a2a,D,judge_evaluation,train,4703,,f2590a47-660e-40f6-b921-0f86e54c2a2a,a0ee010a-d27d-4f0d-b170-9f420c5d9ce8,1
+D:submission:f75d2b74-c14a-4bf7-87f4-9f67689496af,D,judge_evaluation,train,5299,,f75d2b74-c14a-4bf7-87f4-9f67689496af,ce6f7655-47c5-4cfe-ae66-b20546113207,1
+D:submission:f8483e52-50f6-49c4-8d8c-c627985a5420,D,judge_evaluation,train,13672,,f8483e52-50f6-49c4-8d8c-c627985a5420,e0082468-873b-4d2e-bca9-73564c4f04ca,1
+D:submission:f856fe3c-b315-400f-b8fb-7d7392e00b74,D,judge_evaluation,train,1181,,f856fe3c-b315-400f-b8fb-7d7392e00b74,ff85523f-3036-4bb7-a96b-c401fd6309ef,3
+D:submission:faf54feb-cc6b-4332-8002-7b030321c5f4,D,judge_evaluation,train,12133,,faf54feb-cc6b-4332-8002-7b030321c5f4,cd4445e3-933b-4972-87e8-f0b46f70c5d4,1

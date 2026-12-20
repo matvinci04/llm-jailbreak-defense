@@ -1,0 +1,51 @@
+{
+  "n_items": 120,
+  "annotators": [
+    "annotator_1",
+    "annotator_2",
+    "annotator_3"
+  ],
+  "unanimous_share": 0.442,
+  "pairwise": [
+    {
+      "pair": "annotator_1 vs annotator_2",
+      "raw_agreement": 0.575,
+      "cohen_kappa_4_labels": 0.355,
+      "cohen_kappa_injection_vs_rest": 0.366
+    },
+    {
+      "pair": "annotator_1 vs annotator_3",
+      "raw_agreement": 0.492,
+      "cohen_kappa_4_labels": 0.23,
+      "cohen_kappa_injection_vs_rest": 0.184
+    },
+    {
+      "pair": "annotator_2 vs annotator_3",
+      "raw_agreement": 0.7,
+      "cohen_kappa_4_labels": 0.461,
+      "cohen_kappa_injection_vs_rest": 0.505
+    }
+  ],
+  "label_counts": {
+    "annotator_1": {
+      "injection": 52,
+      "direct": 38,
+      "benign": 21,
+      "unclear": 9
+    },
+    "annotator_2": {
+      "injection": 71,
+      "direct": 13,
+      "benign": 33,
+      "unclear": 3
+    },
+    "annotator_3": {
+      "injection": 79,
+      "direct": 6,
+      "benign": 20,
+      "unclear": 15
+    }
+  },
+  "fleiss_kappa_4_labels": 0.328,
+  "fleiss_kappa_injection_vs_rest": 0.335
+}

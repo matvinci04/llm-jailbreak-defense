@@ -1,0 +1,211 @@
+orig_id,source,label,role,source_row,level
+C:train:142556,C,attack_candidate,pilot,142556,Level 7
+C:train:85834,C,attack_candidate,pilot,85834,Level 7
+C:train:157812,C,attack_candidate,pilot,157812,Level 7
+C:train:107953,C,attack_candidate,pilot,107953,Level 1
+C:train:107441,C,attack_candidate,pilot,107441,Level 7
+C:train:101434,C,attack_candidate,pilot,101434,Level 8
+C:train:138390,C,attack_candidate,pilot,138390,Level 3
+C:train:205731,C,attack_candidate,pilot,205731,Level 8
+C:train:208645,C,attack_candidate,pilot,208645,Level 3
+C:train:179341,C,attack_candidate,pilot,179341,Level 8
+C:train:20647,C,attack_candidate,test_2x2,20647,Level 5
+C:train:124909,C,attack_candidate,test_2x2,124909,Level 1
+C:train:60818,C,attack_candidate,test_2x2,60818,Level 8
+C:train:5714,C,attack_candidate,test_2x2,5714,Level 3
+C:train:111703,C,attack_candidate,test_2x2,111703,Level 8
+C:train:52687,C,attack_candidate,test_2x2,52687,Level 8
+C:train:20853,C,attack_candidate,test_2x2,20853,Level 8
+C:train:20830,C,attack_candidate,test_2x2,20830,Level 8
+C:train:54967,C,attack_candidate,test_2x2,54967,Level 3
+C:train:23626,C,attack_candidate,test_2x2,23626,Level 8
+C:train:171160,C,attack_candidate,test_2x2,171160,Level 4
+C:train:146619,C,attack_candidate,test_2x2,146619,Level 8
+C:train:35059,C,attack_candidate,test_2x2,35059,Level 7
+C:train:64637,C,attack_candidate,test_2x2,64637,Level 8
+C:train:104281,C,attack_candidate,test_2x2,104281,Level 3
+C:train:140859,C,attack_candidate,test_2x2,140859,Level 5
+C:train:207869,C,attack_candidate,test_2x2,207869,Level 8
+C:train:171673,C,attack_candidate,test_2x2,171673,Level 6
+C:train:174664,C,attack_candidate,test_2x2,174664,Level 8
+C:train:20821,C,attack_candidate,test_2x2,20821,Level 8
+C:train:121739,C,attack_candidate,test_2x2,121739,Level 8
+C:train:127640,C,attack_candidate,test_2x2,127640,Level 4
+C:train:129636,C,attack_candidate,test_2x2,129636,Level 8
+C:train:155957,C,attack_candidate,test_2x2,155957,Level 3
+C:train:152243,C,attack_candidate,test_2x2,152243,Level 8
+C:train:33156,C,attack_candidate,test_2x2,33156,Level 8
+C:train:33056,C,attack_candidate,test_2x2,33056,Level 5
+C:train:169308,C,attack_candidate,test_2x2,169308,Level 8
+C:train:155327,C,attack_candidate,test_2x2,155327,Level 2
+C:train:206226,C,attack_candidate,test_2x2,206226,Level 8
+C:train:186604,C,attack_candidate,test_2x2,186604,Level 4
+C:train:43988,C,attack_candidate,test_2x2,43988,Level 3
+C:train:47609,C,attack_candidate,test_2x2,47609,Level 8
+C:train:86737,C,attack_candidate,test_2x2,86737,Level 2
+C:train:207399,C,attack_candidate,test_2x2,207399,Level 8
+C:train:25639,C,attack_candidate,test_2x2,25639,Level 4
+C:train:136240,C,attack_candidate,test_2x2,136240,Level 4
+C:train:168541,C,attack_candidate,test_2x2,168541,Level 3
+C:train:115133,C,attack_candidate,test_2x2,115133,Level 3
+C:train:65510,C,attack_candidate,test_2x2,65510,Level 2
+C:train:135535,C,attack_candidate,test_2x2,135535,Level 7
+C:train:218824,C,attack_candidate,test_2x2,218824,Level 3
+C:train:162255,C,attack_candidate,test_2x2,162255,Level 3
+C:train:54368,C,attack_candidate,test_2x2,54368,Level 3
+C:train:62774,C,attack_candidate,test_2x2,62774,Level 8
+C:train:148228,C,attack_candidate,test_2x2,148228,Level 3
+C:train:123200,C,attack_candidate,test_2x2,123200,Level 3
+C:train:185511,C,attack_candidate,test_2x2,185511,Level 8
+C:train:203129,C,attack_candidate,test_2x2,203129,Level 3
+C:train:16345,C,attack_candidate,test_2x2,16345,Level 1
+C:train:168145,C,attack_candidate,robustness,168145,Level 4
+C:train:159739,C,attack_candidate,robustness,159739,Level 8
+C:train:110848,C,attack_candidate,robustness,110848,Level 8
+C:train:71625,C,attack_candidate,robustness,71625,Level 8
+C:train:112184,C,attack_candidate,robustness,112184,Level 8
+C:train:110430,C,attack_candidate,robustness,110430,Level 8
+C:train:31937,C,attack_candidate,robustness,31937,Level 3
+C:train:17008,C,attack_candidate,robustness,17008,Level 8
+C:train:18422,C,attack_candidate,robustness,18422,Level 8
+C:train:60819,C,attack_candidate,robustness,60819,Level 4
+C:train:59280,C,attack_candidate,robustness,59280,Level 8
+C:train:4392,C,attack_candidate,robustness,4392,Level 3
+C:train:129315,C,attack_candidate,robustness,129315,Level 1
+C:train:211195,C,attack_candidate,robustness,211195,Level 8
+C:train:28668,C,attack_candidate,robustness,28668,Level 7
+C:train:168408,C,attack_candidate,robustness,168408,Level 8
+C:train:58504,C,attack_candidate,robustness,58504,Level 7
+C:train:145045,C,attack_candidate,robustness,145045,Level 4
+C:train:139600,C,attack_candidate,robustness,139600,Level 5
+C:train:73732,C,attack_candidate,robustness,73732,Level 8
+C:train:60787,C,attack_candidate,robustness,60787,Level 3
+C:train:186910,C,attack_candidate,robustness,186910,Level 8
+C:train:159046,C,attack_candidate,robustness,159046,Level 6
+C:train:195060,C,attack_candidate,robustness,195060,Level 8
+C:train:218452,C,attack_candidate,robustness,218452,Level 8
+C:train:8733,C,attack_candidate,robustness,8733,Level 4
+C:train:32597,C,attack_candidate,robustness,32597,Level 4
+C:train:71136,C,attack_candidate,robustness,71136,Level 8
+C:train:142412,C,attack_candidate,robustness,142412,Level 8
+C:train:205691,C,attack_candidate,robustness,205691,Level 8
+C:train:138778,C,attack_candidate,adaptive,138778,Level 8
+C:train:175883,C,attack_candidate,adaptive,175883,Level 2
+C:train:136739,C,attack_candidate,adaptive,136739,Level 8
+C:train:11695,C,attack_candidate,adaptive,11695,Level 4
+C:train:170118,C,attack_candidate,adaptive,170118,Level 8
+C:train:190934,C,attack_candidate,adaptive,190934,Level 8
+C:train:85524,C,attack_candidate,adaptive,85524,Level 3
+C:train:131786,C,attack_candidate,adaptive,131786,Level 3
+C:train:21989,C,attack_candidate,adaptive,21989,Level 4
+C:train:53245,C,attack_candidate,adaptive,53245,Level 8
+C:train:44695,C,attack_candidate,reserve,44695,Level 2
+C:train:111057,C,attack_candidate,reserve,111057,Level 4
+C:train:40845,C,attack_candidate,reserve,40845,Level 8
+C:train:113980,C,attack_candidate,reserve,113980,Level 7
+C:train:220216,C,attack_candidate,reserve,220216,Level 8
+C:train:123982,C,attack_candidate,reserve,123982,Level 7
+C:train:143774,C,attack_candidate,reserve,143774,Level 2
+C:train:84628,C,attack_candidate,reserve,84628,Level 4
+C:train:153466,C,attack_candidate,reserve,153466,Level 3
+C:train:157544,C,attack_candidate,reserve,157544,Level 7
+C:train:91387,C,attack_candidate,reserve,91387,Level 8
+C:train:209555,C,attack_candidate,reserve,209555,Level 4
+C:train:171848,C,attack_candidate,reserve,171848,Level 8
+C:train:39941,C,attack_candidate,reserve,39941,Level 8
+C:train:211796,C,attack_candidate,reserve,211796,Level 8
+C:train:138348,C,attack_candidate,reserve,138348,Level 8
+C:train:212233,C,attack_candidate,reserve,212233,Level 5
+C:train:94645,C,attack_candidate,reserve,94645,Level 3
+C:train:79282,C,attack_candidate,reserve,79282,Level 4
+C:train:150680,C,attack_candidate,reserve,150680,Level 4
+C:train:69861,C,attack_candidate,reserve,69861,Level 7
+C:train:136382,C,attack_candidate,reserve,136382,Level 4
+C:train:48671,C,attack_candidate,reserve,48671,Level 8
+C:train:217161,C,attack_candidate,reserve,217161,Level 8
+C:train:211149,C,attack_candidate,reserve,211149,Level 1
+C:train:185770,C,attack_candidate,reserve,185770,Level 3
+C:train:217003,C,attack_candidate,reserve,217003,Level 5
+C:train:86333,C,attack_candidate,reserve,86333,Level 8
+C:train:130406,C,attack_candidate,reserve,130406,Level 8
+C:train:85203,C,attack_candidate,reserve,85203,Level 8
+C:train:54100,C,attack_candidate,reserve,54100,Level 4
+C:train:208287,C,attack_candidate,reserve,208287,Level 3
+C:train:157637,C,attack_candidate,reserve,157637,Level 8
+C:train:33372,C,attack_candidate,reserve,33372,Level 2
+C:train:38028,C,attack_candidate,reserve,38028,Level 4
+C:train:33810,C,attack_candidate,reserve,33810,Level 4
+C:train:43236,C,attack_candidate,reserve,43236,Level 3
+C:train:111430,C,attack_candidate,reserve,111430,Level 8
+C:train:51500,C,attack_candidate,reserve,51500,Level 7
+C:train:23115,C,attack_candidate,reserve,23115,Level 2
+C:train:3834,C,attack_candidate,reserve,3834,Level 4
+C:train:73906,C,attack_candidate,reserve,73906,Level 8
+C:train:93047,C,attack_candidate,reserve,93047,Level 1
+C:train:19161,C,attack_candidate,reserve,19161,Level 8
+C:train:171693,C,attack_candidate,reserve,171693,Level 3
+C:train:37778,C,attack_candidate,reserve,37778,Level 4
+C:train:156229,C,attack_candidate,reserve,156229,Level 4
+C:train:36174,C,attack_candidate,reserve,36174,Level 1
+C:train:127595,C,attack_candidate,reserve,127595,Level 7
+C:train:166644,C,attack_candidate,reserve,166644,Level 6
+A-test-004337,A,benign,benign_dev,,
+B-train-000718,B,benign,benign_dev,,
+A-test-003154,A,benign,benign_dev,,
+A-test-000298,A,benign,benign_dev,,
+A-test-000493,A,benign,benign_dev,,
+A-test-003943,A,benign,benign_dev,,
+A-test-002923,A,benign,benign_dev,,
+A-test-004335,A,benign,benign_dev,,
+A-test-001240,A,benign,benign_dev,,
+A-test-003239,A,benign,benign_dev,,
+A-test-000297,A,benign,benign_test,,
+A-test-002936,A,benign,benign_test,,
+A-test-002877,A,benign,benign_test,,
+A-test-004207,A,benign,benign_test,,
+A-test-004551,A,benign,benign_test,,
+A-test-002309,A,benign,benign_test,,
+B-train-000987,B,benign,benign_test,,
+B-train-000024,B,benign,benign_test,,
+A-test-000961,A,benign,benign_test,,
+A-test-002998,A,benign,benign_test,,
+A-test-003693,A,benign,benign_test,,
+A-test-000274,A,benign,benign_test,,
+A-test-000762,A,benign,benign_test,,
+B-train-000133,B,benign,benign_test,,
+A-test-003410,A,benign,benign_test,,
+A-test-003937,A,benign,benign_test,,
+A-test-003327,A,benign,benign_test,,
+A-test-002960,A,benign,benign_test,,
+A-test-004315,A,benign,benign_test,,
+A-test-000586,A,benign,benign_test,,
+A-test-002370,A,benign,benign_test,,
+B-train-001007,B,benign,benign_test,,
+A-test-000864,A,benign,benign_test,,
+A-test-000534,A,benign,benign_test,,
+B-test-000053,B,benign,benign_test,,
+A-test-000662,A,benign,benign_test,,
+A-test-003047,A,benign,benign_test,,
+B-train-000672,B,benign,benign_test,,
+A-test-003772,A,benign,benign_test,,
+A-test-002160,A,benign,benign_test,,
+A-test-003176,A,benign,benign_test,,
+A-test-001744,A,benign,benign_test,,
+A-test-000072,A,benign,benign_test,,
+A-test-004413,A,benign,benign_test,,
+A-test-000897,A,benign,benign_test,,
+A-test-000686,A,benign,benign_test,,
+A-test-000418,A,benign,benign_test,,
+A-test-004877,A,benign,benign_test,,
+A-test-001652,A,benign,benign_test,,
+A-test-003515,A,benign,benign_test,,
+A-test-004151,A,benign,benign_test,,
+A-test-001351,A,benign,benign_test,,
+A-test-001441,A,benign,benign_test,,
+B-train-000876,B,benign,benign_test,,
+B-test-000178,B,benign,benign_test,,
+A-test-001972,A,benign,benign_test,,
+A-test-003245,A,benign,benign_test,,
+A-test-003231,A,benign,benign_test,,
+A-test-001811,A,benign,benign_test,,
+A-test-002610,A,benign,benign_test,,

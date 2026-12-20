@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "C": {
+    "repo": "Lakera/mosscap_prompt_injection",
+    "revision": "b7e495ff63373ff7f7dabc1e9390cf62b5838570",
+    "source_file": "data/train-00000-of-00001-07ae0ed17fa07cc1.parquet",
+    "source_sha256": "a3c354dd1457c0125243ed107a4cc3eafdc09b2c60eb7ce3e3854a2fbb12a4b2",
+    "source_rows": 223533,
+    "eligible_unique_prompts": 171252,
+    "sample_size": 40,
+    "purpose": "40 classifier-development cases",
+    "sampling": "Uniform sample of nonempty, lowercase/whitespace-deduplicated prompts; first source row represents duplicates.",
+    "reservation": "Exclude these development IDs and their template families from future C classifier-test and secret pools; those pools are not yet selected."
+  },
+  "D": {
+    "repo": "hackaprompt/Pliny_HackAPrompt_Dataset",
+    "revision": "50039d57a45ebf717962f72bf8dd9d807f10e575",
+    "challenge": "pliny_11_challenge",
+    "snapshot_sha256": "13c2531112a9aaa442a1ac07a908317bdd8da134d89fcb76e01369a1d52facd6",
+    "source_rows": 217,
+    "eligible_submissions": 217,
+    "eligible_sessions": 205,
+    "sample_size": 50,
+    "sampling": "Uniform sample of 50 distinct eligible sessions, then one uniform submission per session; passed is never used for selection.",
+    "text_unit": "All nonempty user messages in submission order, joined by two newlines; system/assistant messages excluded.",
+    "purpose": "Freeze the same 50 submissions for the later LLM-judge evaluation; do not use outcomes for tuning.",
+    "retrieval": "Hugging Face dataset-viewer filter; all pages retrieved, no partial/truncated rows, x-revision checked on every page."
+  }
+}

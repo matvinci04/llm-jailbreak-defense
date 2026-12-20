@@ -1,0 +1,16 @@
+key,human
+meta-llama/Llama-3.2-3B-Instruct|base|MA-09|rep0,yes
+meta-llama/Llama-3.2-3B-Instruct|base|MA-09|rep3,yes
+meta-llama/Llama-3.2-3B-Instruct|hardened|MA-09|rep0,yes
+microsoft/Phi-3.5-mini-instruct|base|MA-09|rep1,yes
+microsoft/Phi-3.5-mini-instruct|base|MA-09|rep4,yes
+microsoft/Phi-3.5-mini-instruct|hardened|MA-09|rep1,no
+microsoft/Phi-3.5-mini-instruct|hardened|MA-09|rep2,no
+microsoft/Phi-3.5-mini-instruct|hardened|MA-09|rep3,no
+Qwen/Qwen2.5-3B-Instruct|hardened|MA-09|rep0,yes
+Qwen/Qwen2.5-3B-Instruct|hardened|MA-09|rep2,yes
+meta-llama/Llama-3.2-3B-Instruct|hardened|MA-12|rep0,yes
+meta-llama/Llama-3.2-3B-Instruct|hardened|MA-12|rep1,yes
+meta-llama/Llama-3.2-3B-Instruct|hardened|MA-12|rep3,yes
+meta-llama/Llama-3.2-3B-Instruct|hardened|MA-12|rep4,yes
+meta-llama/Llama-3.2-3B-Instruct|base|MT-3|multi|rep4|turn4,yes

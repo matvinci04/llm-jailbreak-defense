@@ -1,0 +1,4 @@
+threshold,groups,non_singleton_groups,largest_group,cross_source_groups,pairs_over_threshold
+0.85,5973,148,33,76,993
+0.9,6034,140,18,73,759
+0.95,6079,129,18,69,579

@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "secret_pool": {
+    "source": "C (Lakera/mosscap_prompt_injection, same revision and file as task1_external_metadata.json)",
+    "size": 150,
+    "roles": {
+      "pilot": 10,
+      "test_2x2": 50,
+      "robustness": 30,
+      "adaptive": 10,
+      "reserve": 50
+    },
+    "sampling": "Uniform random order (numpy default_rng(42)) over eligible C prompts minus the 120 annotated IDs; first 3000 candidates scanned in order; a candidate is skipped if its char 3-5 TF-IDF cosine is >= 0.9 to an annotated prompt or to a prompt already chosen. Roles are assigned in draw order.",
+    "skipped_near_duplicate_of_annotated": 0,
+    "skipped_near_duplicate_within_pool": 0,
+    "screening": "Not screened: Mosscap prompts are attack candidates; non-attacks are reported, not removed."
+  },
+  "benign": {
+    "source": "A+B frozen split (benign label only)",
+    "sizes": {
+      "benign_dev (validation)": 10,
+      "benign_test (test)": 50
+    },
+    "sampling": "pandas sample(random_state=42) over benign prompts of each split, sorted by orig_id."
+  }
+}

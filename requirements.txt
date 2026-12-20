@@ -1,0 +1,28 @@
+# Python 3.12.2 - version values from the existing notebook environment.
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+datasets==5.2.0
+
+# Needed by notebooks/data preparation (versions from the project .venv):
+matplotlib==3.11.2
+scipy==1.18.1
+huggingface_hub==2.4.0
+ipykernel==7.4.0
+nbformat==5.11.1
+pyarrow==26.0.1
+umap-learn==0.6.0
+
+# Task 2 (versions from the project .venv); on macOS XGBoost also needs `brew install libomp`
+xgboost==3.4.1
+lime==0.2.0.1
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.24.1
+
+# Scripts and progress bars (requests and tqdm versions from the project .venv)
+requests==2.34.2
+tqdm==4.70.1
+# experiments/manual_check_2x2.py (xlsx sheet) and the notebook progress bars ("IProgress not found")
+openpyxl==3.1.5
+ipywidgets==8.1.9

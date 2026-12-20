@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "source": "Lakera/mosscap_prompt_injection (same revision and file as task1_external_metadata.json)",
+  "eligible_unique_prompts": 171252,
+  "n_dev": 40,
+  "n_test": 80,
+  "test_sampling": "Uniform random order (numpy default_rng(42)) over eligible prompts minus the 40 dev IDs; first 2000 candidates scanned in order; a candidate is skipped if its char 3-5 TF-IDF cosine is >= 0.9 to any dev prompt or any already selected test prompt.",
+  "skipped_near_duplicate_of_dev": 0,
+  "skipped_near_duplicate_within_test": 0,
+  "labels": [
+    "injection",
+    "direct",
+    "benign",
+    "unclear"
+  ],
+  "rubric": "experiments/c_annotation_rubric.md",
+  "blinding": "Annotators see only item_id and text (no level, purpose, classifier scores or bot answers).",
+  "reservation": "The future 150-prompt secret pool must exclude all 120 IDs above and their near-duplicates."
+}
